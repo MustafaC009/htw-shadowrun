@@ -1,7 +1,9 @@
 package app;
 
 import java.util.Scanner;
-
+/**
+ * 
+ */
 public class ShadowApp {
     private ShadowRun game;
     private boolean gameRunning = true;
