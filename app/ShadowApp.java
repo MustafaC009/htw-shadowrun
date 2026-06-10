@@ -2,7 +2,9 @@ package app;
 
 import java.util.Scanner;
 /**
- * MustafaC009
+ * Partner 1: MustafaC009
+ * link: https://github.com/MustafaC009/htw-shadowrun
+ * Partner 2: WoodgettFabio
  */
 public class ShadowApp {
     private ShadowRun game;
